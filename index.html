@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversatorio: Ecosistema de Investigación</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Ocultar slides por defecto */
+        .slide {
+            display: none;
+            /* Asegura que el contenido se desplace verticalmente si es necesario */
+            overflow-y: auto; 
+        }
+        /* Mostrar la primera slide */
+        .slide:first-child {
+            display: flex;
+        }
+        /* Estilo para las listas clave */
+        .list-check > li::before {
+            content: '✅';
+            margin-right: 0.5rem;
+            color: #48bb78; /* Tailwind green-500 */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white flex flex-col justify-center items-center min-h-screen p-4 md:p-8">
+
+    <!-- Contenedor Principal de la Presentación -->
+    <div class="w-full max-w-5xl">
+        
+        <!-- Visor de Diapositivas -->
+        <main id="slide-container" class="w-full bg-gray-800 rounded-lg shadow-2xl overflow-hidden border border-gray-700">
+            
+            <!-- Diapositiva 1: Portada -->
+            <section class="slide relative h-[600px] flex flex-col justify-center items-center text-center p-12">
+                <h1 class="text-4xl md:text-5xl font-bold text-blue-300">Ecosistema de Investigación</h1>
+                <h2 class="text-3xl md:text-4xl font-semibold mt-4">Retos y Adaptaciones ante la Inteligencia Artificial</h2>
+                <p class="text-xl text-gray-400 mt-12">Conversatorio VI Congreso Internacional de Educación</p>
+                <p class="text-2xl font-medium mt-8">Dr. Nicolás A. Lázaro, PhD</p>
+                <p class="text-lg text-gray-500 mt-2">Profesor | Investigador</p>
+            </section>
+
+            <!-- Diapositiva 2: Pregunta 1 - Elementos Clave -->
+            <section class="slide h-[600px] flex flex-col justify-start p-12 md:p-16">
+                <h2 class="text-3xl font-bold mb-8 text-blue-300">1. Elementos Clave del Ecosistema de Investigación</h2>
+                <div class="space-y-6">
+                    <!-- Elemento 1 -->
+                    <div class="bg-gray-700 p-4 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold text-green-300 flex items-center">
+                            <span class="mr-3 text-3xl">🌐</span>
+                            Marco de la Ecología de Medios
+                        </h3>
+                        <p class="text-gray-300 ml-8 mt-1">Reconocer el ecosistema como primariamente <span class="font-bold">digital y mediático</span>. La IA no es una herramienta, es una <span class="italic">"nueva especie mediática"</span>.</p>
+                    </div>
+
+                    <!-- Elemento 2 -->
+                    <div class="bg-gray-700 p-4 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold text-green-300 flex items-center">
+                            <span class="mr-3 text-3xl">👥</span>
+                            Reconfiguración del Investigador
+                        </h3>
+                        <p class="text-gray-300 ml-8 mt-1">Transición de <span class="text-red-400">Intermediario</span> a <span class="text-blue-400">Mediador Crítico</span>. Gestionar la <span class="font-bold">Agencia Distribuida</span> (humanos + actantes no humanos como la IA).</p>
+                    </div>
+
+                    <!-- Elemento 3 -->
+                    <div class="bg-gray-700 p-4 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold text-green-300 flex items-center">
+                            <span class="mr-3 text-3xl">🤝</span>
+                            Enfoque de "Investigación Asistida"
+                        </h3>
+                        <p class="text-gray-300 ml-8 mt-1">Integración **ética, crítica y creativa** de la IA. Crear asistentes personalizados para <span class="font-bold">escalar la guía metodológica</span> (p. ej., Bots de Guía).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Diapositiva 3: Pregunta 2 - Retos -->
+            <section class="slide h-[600px] flex flex-col justify-start p-12 md:p-16">
+                <h2 class="text-3xl font-bold mb-8 text-blue-300">2. Retos de la Investigación en Contextos Educativos</h2>
+                
+                <h3 class="text-2xl font-semibold text-red-400 mb-4">A. Retos Cognitivos y Éticos</h3>
+                <ul class="list-disc space-y-3 text-xl text-gray-200 ml-6">
+                    <li><span class="font-semibold">El Mito de Theuth:</span> La "apariencia de sabiduría" y la <span class="italic">pérdida de competencias cognitivas</span> por dependencia.</li>
+                    <li><span class="font-semibold">Suplantación de la Creatividad:</span> Riesgo de producción <span class="text-yellow-300">tautológica</span> o la pérdida de la oportunidad de <span class="italic">autoexploración</span> al escribir.</li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-red-400 mt-6 mb-4">B. Retos Operativos y Metodológicos</h3>
+                <ul class="list-disc space-y-3 text-xl text-gray-200 ml-6">
+                    <li><span class="font-semibold">El Analfabetismo Mediático:</span> Incapacidad para usar la IA de forma <span class="text-yellow-300">avanzada y crítica</span> (más allá del Ctrl+C / Ctrl+V).</li>
+                    <li><span class="font-semibold">Cuello de Botella:</span> Saturación de los directores de tesis, limitando el tiempo para la mentoría profunda.</li>
+                </ul>
+            </section>
+
+            <!-- Diapositiva 4: Pregunta 3 - Adaptación -->
+            <section class="slide h-[600px] flex flex-col justify-start p-12 md:p-16">
+                <h2 class="text-3xl font-bold mb-8 text-blue-300">3. Adaptación a los Cambios Sociales y Tecnológicos</h2>
+
+                <h3 class="text-2xl font-semibold text-green-400 mb-4">Rutas de Adaptación:</h3>
+                <ul class="list-check list-disc space-y-4 text-xl text-gray-200 ml-6" style="list-style-type: '✅  '; padding-left: 1rem;">
+                    <li>
+                        <span class="font-semibold">Rediseño Curricular:</span> Integrar la Ecología de Medios y la IA en el centro del currículo metodológico, no como un anexo.
+                    </li>
+                    <li>
+                        <span class="font-semibold">Diseño de Ecosistemas (Investigación Asistida):</span> Crear y proporcionar Bots de Guía entrenados en la normativa institucional.
+                    </li>
+                    <li>
+                        <span class="font-semibold">Estrategia de Delegación:</span> Delegar tareas procedimentales a la IA para liberar el tiempo humano del director y del tesista.
+                    </li>
+                    <li>
+                        <span class="font-semibold">Conciencia Crítica:</span> Adoptar la IA reconociendo su naturaleza de <span class="italic text-yellow-300">fármaco</span>. El Criterio del investigador es la última instancia de juicio.
+                    </li>
+                </ul>
+                <p class="text-xl italic text-gray-400 mt-8">"El objetivo final es liberar nuestro tiempo para lo que la IA no puede hacer: <span class="font-bold">inspirar, dudar y fomentar la creatividad humana.</span>"</p>
+            </section>
+
+        </main>
+
+        <!-- Navegación y Pie de Página -->
+        <nav class="mt-6 flex items-center justify-between text-gray-400 px-2">
+            <!-- Botón Anterior -->
+            <button id="prev-button" class="bg-gray-700 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg shadow transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed">
+                &larr; Anterior
+            </button>
+            
+            <!-- Contador de Diapositivas -->
+            <div class="flex flex-col items-center">
+                <span id="slide-counter" class="text-lg font-medium text-gray-200"></span>
+                <span class="text-sm">Dr. Lázaro | Conversatorio Ecosistema de Investigación</span>
+            </div>
+
+            <!-- Botón Siguiente -->
+            <button id="next-button" class="bg-blue-700 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg shadow transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed">
+                Siguiente &rarr;
+            </button>
+        </nav>
+    </div>
+
+    <!-- Lógica de JavaScript para la Presentación -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevButton = document.getElementById('prev-button');
+            const nextButton = document.getElementById('next-button');
+            const slideCounter = document.getElementById('slide-counter');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            function showSlide(index) {
+                // Ocultar todas las slides
+                slides.forEach((slide, i) => {
+                    slide.style.display = 'none';
+                });
+
+                // Mostrar la slide actual
+                if (slides[index]) {
+                    slides[index].style.display = 'flex'; // Usar flex como se definió en el CSS
+                }
+
+                // Actualizar contador
+                slideCounter.textContent = `Diapositiva ${index + 1} de ${totalSlides}`;
+
+                // Actualizar estado de botones
+                prevButton.disabled = (index === 0);
+                nextButton.disabled = (index === totalSlides - 1);
+            }
+
+            function nextSlide() {
+                if (currentSlide < totalSlides - 1) {
+                    currentSlide++;
+                    showSlide(currentSlide);
+                }
+            }
+
+            function prevSlide() {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    showSlide(currentSlide);
+                }
+            }
+
+            // Event Listeners para botones
+            nextButton.addEventListener('click', nextSlide);
+            prevButton.addEventListener('click', prevSlide);
+
+            // Event Listeners para teclado (flechas)
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === ' ') { // Espacio o Flecha Derecha
+                    e.preventDefault();
+                    nextSlide();
+                } else if (e.key === 'ArrowLeft') { // Flecha Izquierda
+                    e.preventDefault();
+                    prevSlide();
+                }
+            });
+
+            // Inicializar la primera slide
+            showSlide(currentSlide);
+        });
+    </script>
+
+</body>
+</html>
